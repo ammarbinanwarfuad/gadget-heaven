@@ -1,0 +1,206 @@
+[
+  {
+    "product_id": "P001",
+    "product_title": "Apple iPhone 15 Pro Max",
+    "product_image": "https://i.ibb.co/2FbV59M/iphone-15-pro-max.jpg",
+    "category": "Smartphones",
+    "price": 1299,
+    "description": "Experience the ultimate smartphone with the iPhone 15 Pro Max. Featuring a stunning titanium design, powerful A17 Pro chip, and revolutionary camera system.",
+    "specification": [
+      "6.7-inch Super Retina XDR display",
+      "A17 Bionic chip",
+      "Triple-camera system (48MP Main, 12MP Telephoto, 12MP Ultrawide)",
+      "LiDAR Scanner",
+      "Up to 2TB storage"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "P002",
+    "product_title": "Samsung Galaxy S24 Ultra",
+    "product_image": "https://i.ibb.co/GVrN8Lc/samsung-s24.jpg",
+    "category": "Smartphones",
+    "price": 1199,
+    "description": "The most powerful Galaxy phone yet. With AI-powered features, stunning display, and S Pen integration for ultimate productivity.",
+    "specification": [
+      "6.8-inch Dynamic AMOLED 2X display",
+      "Snapdragon 8 Gen 3",
+      "200MP main camera",
+      "S Pen included",
+      "5000mAh battery"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "P003",
+    "product_title": "Google Pixel 8 Pro",
+    "product_image": "https://i.ibb.co/9yKMQJH/pixel-8-pro.jpg",
+    "category": "Smartphones",
+    "price": 999,
+    "description": "Google's most advanced phone with AI at its core. Incredible camera capabilities and pure Android experience.",
+    "specification": [
+      "6.7-inch LTPO OLED display",
+      "Google Tensor G3",
+      "50MP main camera with AI features",
+      "Magic Eraser and Best Take",
+      "7 years of OS updates"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "P004",
+    "product_title": "OnePlus 12",
+    "product_image": "https://i.ibb.co/9ZQxY8L/oneplus-12.jpg",
+    "category": "Smartphones",
+    "price": 799,
+    "description": "Fast and smooth flagship experience with Hasselblad camera system and blazing fast charging.",
+    "specification": [
+      "6.82-inch AMOLED display",
+      "Snapdragon 8 Gen 3",
+      "Hasselblad camera system",
+      "100W SuperVOOC charging",
+      "5400mAh battery"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "product_id": "P005",
+    "product_title": "Xiaomi 14 Pro",
+    "product_image": "https://i.ibb.co/WgQvYKL/xiaomi-14-pro.jpg",
+    "category": "Smartphones",
+    "price": 899,
+    "description": "Premium flagship with Leica optics and stunning display technology at competitive price.",
+    "specification": [
+      "6.73-inch AMOLED display",
+      "Snapdragon 8 Gen 3",
+      "Leica camera system",
+      "120W HyperCharge",
+      "50W wireless charging"
+    ],
+    "availability": true,
+    "rating": 4.4
+  },
+  {
+    "product_id": "P006",
+    "product_title": "Nothing Phone 2",
+    "product_image": "https://i.ibb.co/7XZvYqN/nothing-phone-2.jpg",
+    "category": "Smartphones",
+    "price": 699,
+    "description": "Unique design with Glyph Interface and pure Android experience. Stand out from the crowd.",
+    "specification": [
+      "6.7-inch LTPO AMOLED display",
+      "Snapdragon 8+ Gen 1",
+      "Glyph Interface",
+      "50MP dual camera",
+      "4700mAh battery"
+    ],
+    "availability": false,
+    "rating": 4.3
+  },
+  {
+    "product_id": "P007",
+    "product_title": "MacBook Pro 16-inch M3 Max",
+    "product_image": "https://i.ibb.co/9wKLqYL/macbook-pro-16.jpg",
+    "category": "Computers",
+    "price": 3499,
+    "description": "The ultimate pro laptop with M3 Max chip. Unprecedented performance for creative professionals.",
+    "specification": [
+      "16.2-inch Liquid Retina XDR display",
+      "Apple M3 Max chip",
+      "Up to 128GB unified memory",
+      "Up to 8TB SSD storage",
+      "22-hour battery life"
+    ],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "product_id": "P008",
+    "product_title": "Dell XPS 15",
+    "product_image": "https://i.ibb.co/YdMbLqY/dell-xps-15.jpg",
+    "category": "Computers",
+    "price": 1899,
+    "description": "Premium Windows laptop with stunning OLED display and powerful performance for creators.",
+    "specification": [
+      "15.6-inch OLED 3.5K display",
+      "Intel Core i9-13900H",
+      "NVIDIA RTX 4070",
+      "32GB RAM",
+      "1TB SSD"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "P009",
+    "product_title": "Apple Watch Series 9",
+    "product_image": "https://i.ibb.co/7JYqN8L/apple-watch-9.jpg",
+    "category": "Smart Watches",
+    "price": 429,
+    "description": "Advanced health and fitness features with the brightest display ever. Your perfect companion.",
+    "specification": [
+      "Always-On Retina display",
+      "S9 SiP chip",
+      "Double tap gesture",
+      "Blood oxygen monitoring",
+      "ECG and heart rate tracking"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "P010",
+    "product_title": "Samsung Galaxy Watch 6",
+    "product_image": "https://i.ibb.co/9ZnQxYL/galaxy-watch-6.jpg",
+    "category": "Smart Watches",
+    "price": 349,
+    "description": "Comprehensive health tracking with Wear OS. Perfect for Android users.",
+    "specification": [
+      "1.5-inch Super AMOLED display",
+      "Exynos W930",
+      "Body composition analysis",
+      "Sleep tracking",
+      "40-hour battery life"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "product_id": "P011",
+    "product_title": "Anker 747 PowerBank",
+    "product_image": "https://i.ibb.co/9ZQxY8M/anker-747.jpg",
+    "category": "Power Banks",
+    "price": 149,
+    "description": "Massive 25,600mAh capacity with 87W output. Charge multiple devices at once.",
+    "specification": [
+      "25,600mAh capacity",
+      "87W USB-C output",
+      "Charges laptop and phone",
+      "Smart power distribution",
+      "LED display"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "P012",
+    "product_title": "Belkin 3-in-1 Wireless Charger",
+    "product_image": "https://i.ibb.co/7XZvYqO/belkin-3in1.jpg",
+    "category": "Chargers",
+    "price": 129,
+    "description": "Charge your iPhone, Apple Watch, and AirPods simultaneously with this elegant charging station.",
+    "specification": [
+      "15W fast wireless charging",
+      "Charges 3 devices at once",
+      "MagSafe compatible",
+      "Premium design",
+      "LED indicator"
+    ],
+    "availability": true,
+    "rating": 4.4
+  }
+]
